@@ -9,6 +9,7 @@ export default function Navbar() {
         </Link>
         <div className="flex gap-6 text-sm">
           <Link href="/dashboard" className="hover:text-brass">Dashboard</Link>
+          <Link href="/channel-review" className="hover:text-brass">Channel review</Link>
           <Link href="/pricing" className="hover:text-brass">Availability</Link>
           <a href="https://github.com/DealPatrol/agent-phone-farm" className="hover:text-brass" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
